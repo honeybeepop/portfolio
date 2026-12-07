@@ -7,6 +7,7 @@ html, body {
 }
 
 h1 {
+  padding: 75;
   font-family: fayte, sans-serif;
   font-style: normal;
   font-weight: 400;
@@ -20,3 +21,6 @@ canvas {
   background-image: url(./assets/doodles/cc-star3.png) "position:relative; height: 150; width: 150; left: 5px;"
 }
 
+.doodles:hover{
+  transform:rotate(-7deg)
+}
