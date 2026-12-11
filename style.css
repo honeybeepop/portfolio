@@ -14,7 +14,7 @@ h1 {
   font-weight: 400;
   font-size: 70px;
   color: #2d1e17;
-  padding-left: 290px; /*style="padding-left: 520px;" for right page header*/
+  padding-left: 290px; /*style="padding-left: 860px;" for right page headers*/
   padding-top: 10px;
 }
 
@@ -31,7 +31,7 @@ canvas {
 
 /*classes and functionality*/
 .tabs:hover {
-  background-image: url(./assets/doodles/cc-star3.png) "position:relative; height: 150; width: 150; left: 5px;"
+  border-image: auto; url(./assets/doodles/cc-star3.png) "position:absolute; height: 300; width: 300; left: 500px;"
 }
 
 .doodles {
