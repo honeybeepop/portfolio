@@ -14,7 +14,7 @@ h1 {
   font-weight: 400;
   font-size: 70px;
   color: #2d1e17;
-  padding-left: 290px; /*style="padding-left: 860px;" for right page headers*/
+  padding-left: 300px; /*style="padding-left: 860px;" for right page headers. baseline, override for longer/shorter headers*/
   padding-top: 10px;
 }
 
