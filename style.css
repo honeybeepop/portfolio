@@ -5,6 +5,9 @@ html, body {
   font-family: "dreaming-outloud-sans", sans-serif;
   font-weight: 400;
   font-style: normal;
+  color:#5f3f2c;
+  font-size: 22.5px;
+  line-height: 30px;
 }
 
 /*page headers*/
@@ -23,6 +26,7 @@ h2 {
   font-family: fayte, sans-serif;
   font-style: normal;
   font-weight: 400;
+  color:#5f3f2c;
 }
 
 canvas {
