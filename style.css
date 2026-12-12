@@ -9,8 +9,7 @@ html, body {
   font-size: 22.5px;
   line-height: 30px;
 }
-
-/*page headers*/
+/*left side header*/
 h1 {
   font-family: fayte, sans-serif;
   font-style: normal;
@@ -19,7 +18,7 @@ h1 {
   color: #2d1e17;
   padding-top: 35px;
 }
-
+/*right side header*/
 h1r {
   font-family: fayte, sans-serif;
   font-style: normal;
@@ -28,7 +27,7 @@ h1r {
   color: #2d1e17;
   padding-top: 35px;
 }
-
+/*head 2 & canv.*/
 h2 {
   padding: 75;
   font-family: fayte, sans-serif;
@@ -36,7 +35,6 @@ h2 {
   font-weight: 400;
   color:#5f3f2c;
 }
-
 canvas {
   display: block;
 }
@@ -65,4 +63,18 @@ transform: translateY(-666px)
   width:550px;
   height: 666px;
   padding-left: 250px;
+}
+
+.dialoguebox {
+  width: 300px;
+    position: absolute;
+    right: 10%;
+    top: 20%;
+    padding:5px;
+    border-style:double;
+    border-color: #6d675c;
+    border-width: 3px;
+    background-color:#f8ebd5;
+    display: none;
+    z-index:8;
 }
