@@ -17,7 +17,15 @@ h1 {
   font-weight: 400;
   font-size: 70px;
   color: #2d1e17;
-  padding-left: 300px; /*style="padding-left: 860px;" for right page headers. baseline, override for longer/shorter headers*/
+  padding-top: 35px;
+}
+
+h1r {
+  font-family: fayte, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 70px;
+  color: #2d1e17;
   padding-top: 35px;
 }
 
@@ -43,4 +51,18 @@ transition: .2s ease;
 
 .doodles:hover{
   transform:rotate(-7deg)
+}
+
+.right-pages {
+width:550px;
+height:666px;
+padding-left: 830px;
+padding-top: 35px;
+transform: translateY(-666px)
+}
+
+.left-pages {
+  width:550px;
+  height: 666px;
+  padding-left: 250px;
 }
