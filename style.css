@@ -55,8 +55,8 @@ transition: .2s ease;
 .right-pages {
 width:525px;
 height:666px;
-padding-left: 830px;
-padding-top: 35px;
+margin-left: 830px;
+margin-top: 35px;
 transform: translateY(-666px);
 max-height: 775px;
 }
@@ -64,6 +64,6 @@ max-height: 775px;
 .left-pages {
   width:550px;
   height: 666px;
-  padding-left: 250px;
+  margin-left: 250px;
   max-height: 775px;
 }
