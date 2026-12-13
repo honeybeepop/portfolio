@@ -8,6 +8,7 @@ html, body {
   color:#5f3f2c;
   font-size: 22.5px;
   line-height: 30px;
+  max-height: 775px;
 }
 /*left side header*/
 h1 {
@@ -52,29 +53,17 @@ transition: .2s ease;
 }
 
 .right-pages {
-width:550px;
+width:525px;
 height:666px;
 padding-left: 830px;
 padding-top: 35px;
-transform: translateY(-666px)
+transform: translateY(-666px);
+max-height: 775px;
 }
 
 .left-pages {
   width:550px;
   height: 666px;
   padding-left: 250px;
-}
-
-.dialoguebox {
-  width: 300px;
-    position: absolute;
-    right: 10%;
-    top: 20%;
-    padding:5px;
-    border-style:double;
-    border-color: #6d675c;
-    border-width: 3px;
-    background-color:#f8ebd5;
-    display: none;
-    z-index:8;
+  max-height: 775px;
 }
